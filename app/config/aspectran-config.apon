@@ -1,3 +1,23 @@
+logging: {
+    console: false
+    level: {
+        gs.scheduler: debug
+    }
+    profiles: {
+        dev: {
+            level: {
+                com.aspectran: debug
+            }
+        }
+        prod: {
+            console: false
+            level: {
+                root: info
+                com.aspectran: info
+            }
+        }
+    }
+}
 context: {
     name: root
     rules: /config/aspectran-rules.xml
